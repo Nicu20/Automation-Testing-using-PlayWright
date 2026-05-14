@@ -1,0 +1,36 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003ABrowserTest_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E3_003Fresharper_002Dhost_003FSourcesCache_003F1565305f29514c2a27756f9f8d4e663e4b9fff6a563684c0124983bc12c3d3b_003FBrowserTest_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AContextTest_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fe65da1912132bd903396de27ba5c43fd959b1e192bd7a6cd1589e801509c_003FContextTest_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003APageTest_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fde6542d937643b491cf187b3e8464c5e88343df302a7ad18f0ebce95d44bd4_003FPageTest_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003APlaywrightTest_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E3_003Fresharper_002Dhost_003FSourcesCache_003F6d6c5e1d87aedee50ac6ba70438d1dd2d36aa93fa7039acb4c2b9dcfbb_003FPlaywrightTest_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	
+	<s:String x:Key="/Default/Environment/Highlighting/HighlightingMode/@EntryValue">MarkersAndFullLine</s:String>
+	
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=679d4c45_002D2211_002D437a_002Daea6_002D3d4eda0f67a2/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Register_User" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Register_User&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.CreateUser&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Login_User_Correctly&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Login_User_Incorrectly&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Logout_User&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Register_User_That_Exists&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Contact_Us_Form&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Test_Case_Page&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.All_Products_Detail_Page&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Search_Product&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Subscrition_Home_Page&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Subscription_Cart_Page&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Add_Products&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Product_Quantity&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Remove_Product_From_Cart&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::C05D53B3-80D6-40FC-BD45-D94A2622995F::net9.0::QA_Quest.Tests.Add_Review&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	
+	
+	
+	
+	<s:Boolean x:Key="/Default/Housekeeping/UnitTestingMru/UnitTestRunner/EnvironmentVariablesIndexed/=DOTNET_005FENVIRONMENT/@EntryIndexRemoved">True</s:Boolean>
+	<s:String x:Key="/Default/Housekeeping/UnitTestingMru/UnitTestRunner/EnvironmentVariablesIndexed/=HEADED/@EntryIndexedValue">1</s:String>
+	<s:Boolean x:Key="/Default/Housekeeping/UnitTestingMru/UnitTestRunner/EnvironmentVariablesIndexed/=RESHARPER_005FHOST_005FVERSION/@EntryIndexRemoved">True</s:Boolean>
+	<s:Boolean x:Key="/Default/Housekeeping/UnitTestingMru/UnitTestRunner/EnvironmentVariablesIndexed/=RESHARPER_005FHOST/@EntryIndexRemoved">True</s:Boolean></wpf:ResourceDictionary>
